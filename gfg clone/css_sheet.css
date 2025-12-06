@@ -1,0 +1,116 @@
+
+/* .href-container { */
+    /* color: black;
+    
+    justify-content: center;
+    display: flex;
+    gap: 50px;
+    margin: 10px;
+    white-space: nowrap;
+} */
+ /* Navbar container */
+ .navbar{
+    background-color: #7ad6e7;   /* change color if needed */
+    padding: 12px 20px;
+    border-radius: 8px;
+    
+}
+
+/* Remove bullet points & align items horizontally */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Style links */
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+    text-align: center;
+    display: flex;
+}
+
+/* Hover effect */
+.navbar ul li a:hover {
+    background-color: #0d5a63;
+}
+.href-container a{
+    color:black
+}
+   h1{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+   }
+   div{
+    background-color: rgb(183, 245, 224);
+   }
+   input{
+     
+    text-align: center;
+   }
+   .search-container{
+    width: 60%;
+    margin: 40px auto;
+    padding:12px 20px;
+    display: flex;
+    align-items: center;
+    background: white;
+    border:2px solid;
+    border-radius: 50px;
+    box-shadow: 0px 2px 8px;
+    
+   }
+
+   
+.search-container input {
+    flex: 1;                  
+    border: none;
+    outline: none;
+    font-size: 18px;
+    padding: 10px;
+}
+
+.search-icon {
+    font-size: 22px;
+    color: green;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+
+.tag-container {
+    justify-content: center;
+    display: flex;
+    gap: 16px;
+    margin: 5px;
+
+    align-items: center;
+}
+
+.tag {
+    padding: 8px 20px;        
+    border: 1px solid #ccc;   
+    border-radius: 10px;      
+    cursor: pointer;
+    font-size:16 ;
+    background: white;
+}
+
+.tag.green {
+    background: #038a5e;      
+    color: white;
+    border:10px ;
+}
+
+.help{
+    display: flex;
+    text-align: left;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     
+}
